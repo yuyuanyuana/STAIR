@@ -125,7 +125,7 @@ def hgat_data(adata,
             if target_tmp != source_tmp:
                 # print('het: ', target_tmp, source_tmp)
                 
-                if (source_tmp, '1', target_tmp) in list(feat_dict.keys()):
+                if (source_tmp, '1', target_tmp) in cross_adj_dict:
 
                     cross_adj_dict[target_tmp, '1', source_tmp] = cross_adj_dict[source_tmp, '1', target_tmp][[1,0],:]
 
